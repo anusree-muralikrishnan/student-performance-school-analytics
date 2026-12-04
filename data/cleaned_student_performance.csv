@@ -1,0 +1,501 @@
+Student_ID,Class,Gender,Subject,Attendance_Percentage,Study_Hours_Per_Day,Assignment_Score,Exam_Score
+STU001,Grade 11,Female,Science,68,6.6,44,54.2
+STU002,Grade 12,Female,English,85,5.9,36,44.8
+STU003,Grade 10,Female,Computer Science,78,2.5,45,55.1
+STU004,Grade 12,Male,Computer Science,67,1.6,84,50.5
+STU005,Grade 12,Female,Mathematics,51,5.8,65,34.1
+STU006,Grade 9,Male,Computer Science,50,5.6,90,72.1
+STU007,Grade 10,Male,English,96,2.9,43,43.8
+STU008,Grade 10,Male,Science,54,7.7,55,58.8
+STU009,Grade 10,Male,Mathematics,69,2.1,62,49.6
+STU010,Grade 12,Female,Mathematics,60,4.0,96,64.5
+STU011,Grade 11,Female,Science,91,7.6,41,70.8
+STU012,Grade 10,Male,Computer Science,51,3.9,50,39.5
+STU013,Grade 12,Male,Science,52,5.5,38,50.7
+STU014,Grade 9,Male,Computer Science,72,3.8,38,42.0
+STU015,Grade 11,Female,Science,61,2.9,74,58.7
+STU016,Grade 9,Male,English,69,7.9,51,68.9
+STU017,Grade 11,Male,Computer Science,54,3.9,86,47.9
+STU018,Grade 12,Female,English,86,7.3,86,88.0
+STU019,Grade 8,Female,Mathematics,87,2.6,70,50.0
+STU020,Grade 11,Male,Science,79,2.5,72,61.8
+STU021,Grade 9,Female,Mathematics,58,1.2,84,51.8
+STU022,Grade 12,Female,Mathematics,83,5.6,97,92.7
+STU023,Grade 11,Male,Mathematics,93,3.6,97,67.6
+STU024,Grade 8,Female,Mathematics,84,7.1,96,76.0
+STU025,Grade 8,Male,Science,71,4.3,41,47.0
+STU026,Grade 10,Female,Mathematics,93,7.8,61,68.9
+STU027,Grade 10,Male,Science,73,2.3,48,51.1
+STU028,Grade 9,Male,Science,66,7.1,39,38.8
+STU029,Grade 11,Male,English,59,6.4,89,57.8
+STU030,Grade 11,Female,Computer Science,79,6.4,36,44.1
+STU031,Grade 10,Male,Computer Science,95,6.9,96,91.0
+STU032,Grade 11,Female,Science,72,6.3,55,76.4
+STU033,Grade 11,Male,English,81,5.4,55,57.4
+STU034,Grade 8,Male,Science,66,1.9,44,36.9
+STU035,Grade 10,Female,Science,99,1.2,92,61.9
+STU036,Grade 12,Male,Science,100,7.4,73,88.1
+STU037,Grade 10,Male,English,66,5.3,39,39.4
+STU038,Grade 12,Female,Computer Science,63,6.6,99,75.9
+STU039,Grade 8,Male,English,58,4.4,47,56.1
+STU040,Grade 9,Male,Mathematics,89,1.8,87,64.0
+STU041,Grade 11,Male,English,51,1.9,79,48.9
+STU042,Grade 8,Male,English,94,5.8,66,76.9
+STU043,Grade 11,Female,English,74,4.0,70,30.0
+STU044,Grade 9,Female,English,88,2.4,94,70.1
+STU045,Grade 9,Male,Computer Science,58,4.4,45,39.1
+STU046,Grade 8,Female,Mathematics,71,1.4,97,38.3
+STU047,Grade 9,Male,Computer Science,92,5.1,55,65.2
+STU048,Grade 12,Female,Computer Science,95,2.9,86,77.7
+STU049,Grade 9,Male,English,53,6.6,89,66.1
+STU050,Grade 11,Male,Science,75,3.2,60,60.5
+STU051,Grade 11,Male,Science,78,4.2,68,74.1
+STU052,Grade 11,Male,Computer Science,94,1.1,86,70.6
+STU053,Grade 11,Male,Computer Science,83,1.5,86,72.5
+STU054,Grade 12,Male,English,72,3.7,63,60.4
+STU055,Grade 10,Female,Computer Science,86,4.4,72,62.9
+STU056,Grade 8,Male,English,60,5.2,76,43.8
+STU057,Grade 11,Female,Science,55,3.0,55,41.0
+STU058,Grade 9,Male,Science,67,5.9,76,55.6
+STU059,Grade 11,Female,Mathematics,70,7.0,47,80.2
+STU060,Grade 9,Female,Science,91,6.5,98,78.0
+STU061,Grade 9,Female,Computer Science,85,1.3,51,44.9
+STU062,Grade 11,Male,Science,90,4.4,43,58.5
+STU063,Grade 12,Male,English,87,1.7,75,54.4
+STU064,Grade 9,Female,Science,83,2.7,35,59.4
+STU065,Grade 9,Male,Mathematics,66,7.9,36,50.5
+STU066,Grade 11,Female,Science,86,2.0,94,63.3
+STU067,Grade 9,Male,English,74,4.5,82,55.5
+STU068,Grade 9,Female,English,87,5.3,63,49.1
+STU069,Grade 11,Female,Computer Science,61,5.9,44,45.2
+STU070,Grade 11,Male,Science,72,4.9,92,67.0
+STU071,Grade 8,Female,English,91,1.1,94,55.2
+STU072,Grade 12,Male,Mathematics,71,3.3,55,41.6
+STU073,Grade 12,Female,Computer Science,70,4.6,62,41.2
+STU074,Grade 9,Female,Mathematics,76,1.6,68,47.6
+STU075,Grade 12,Male,Science,80,3.5,42,31.9
+STU076,Grade 9,Male,Science,55,1.2,93,58.1
+STU077,Grade 8,Male,Science,76,1.6,83,54.5
+STU078,Grade 11,Female,Computer Science,89,3.8,51,38.8
+STU079,Grade 11,Male,English,83,1.9,94,57.2
+STU080,Grade 11,Female,Computer Science,61,5.0,79,52.9
+STU081,Grade 12,Female,Mathematics,94,5.8,66,70.1
+STU082,Grade 8,Male,Computer Science,56,6.6,78,77.8
+STU083,Grade 12,Male,Mathematics,59,2.4,99,39.0
+STU084,Grade 12,Female,Computer Science,94,2.2,42,47.1
+STU085,Grade 8,Female,English,66,1.7,77,47.8
+STU086,Grade 8,Male,Mathematics,75,5.5,35,57.0
+STU087,Grade 8,Male,Science,70,5.9,85,70.0
+STU088,Grade 8,Male,Science,77,1.2,58,36.2
+STU089,Grade 11,Male,Computer Science,95,7.6,58,67.5
+STU090,Grade 10,Male,Science,51,1.4,51,27.5
+STU091,Grade 10,Female,Mathematics,92,4.8,39,64.2
+STU092,Grade 8,Female,Science,50,6.0,54,52.6
+STU093,Grade 10,Female,English,100,7.1,55,88.1
+STU094,Grade 10,Female,English,85,6.0,92,73.8
+STU095,Grade 8,Male,Computer Science,100,6.6,65,63.8
+STU096,Grade 10,Male,Mathematics,75,3.4,45,31.3
+STU097,Grade 12,Male,English,78,6.7,86,55.0
+STU098,Grade 9,Female,English,70,1.6,49,24.4
+STU099,Grade 9,Female,Mathematics,60,7.3,41,57.6
+STU100,Grade 8,Male,Science,89,4.8,62,65.8
+STU101,Grade 11,Male,Science,60,6.7,85,52.4
+STU102,Grade 8,Female,Computer Science,85,4.2,92,77.1
+STU103,Grade 11,Female,Science,98,5.5,39,52.6
+STU104,Grade 9,Male,Mathematics,88,4.7,39,53.6
+STU105,Grade 8,Male,English,89,6.1,42,74.4
+STU106,Grade 12,Female,Science,84,1.6,98,69.9
+STU107,Grade 10,Male,Computer Science,83,1.4,44,38.4
+STU108,Grade 11,Male,Science,96,2.7,72,49.7
+STU109,Grade 10,Male,Mathematics,73,2.1,42,18.8
+STU110,Grade 10,Female,Computer Science,71,7.1,59,56.1
+STU111,Grade 8,Female,Science,54,2.5,100,55.1
+STU112,Grade 10,Female,Computer Science,82,7.8,84,67.3
+STU113,Grade 12,Female,Mathematics,85,3.4,83,60.9
+STU114,Grade 10,Female,English,96,2.3,70,57.3
+STU115,Grade 8,Female,Mathematics,69,6.5,75,64.0
+STU116,Grade 12,Female,Mathematics,68,5.6,96,63.7
+STU117,Grade 9,Male,Mathematics,84,4.5,44,53.8
+STU118,Grade 10,Male,Mathematics,92,4.9,55,63.8
+STU119,Grade 8,Male,English,66,6.0,70,51.1
+STU120,Grade 9,Male,English,94,2.6,46,62.8
+STU121,Grade 9,Male,Computer Science,92,8.0,36,62.6
+STU122,Grade 11,Male,Science,83,7.8,47,64.7
+STU123,Grade 12,Male,English,58,5.6,87,71.6
+STU124,Grade 10,Female,English,75,2.4,66,52.6
+STU125,Grade 8,Female,Science,51,5.8,50,60.1
+STU126,Grade 11,Male,English,58,1.5,66,45.7
+STU127,Grade 12,Male,Mathematics,58,1.2,66,35.7
+STU128,Grade 11,Female,Mathematics,89,2.8,45,51.4
+STU129,Grade 12,Male,Science,66,4.2,44,35.2
+STU130,Grade 12,Male,Computer Science,50,7.1,49,55.6
+STU131,Grade 10,Female,Computer Science,74,6.1,51,57.4
+STU132,Grade 12,Male,Science,92,6.2,74,68.5
+STU133,Grade 11,Female,Science,89,4.0,52,53.2
+STU134,Grade 12,Male,Mathematics,91,3.4,89,47.0
+STU135,Grade 10,Female,Computer Science,74,3.6,59,46.3
+STU136,Grade 10,Female,English,88,7.9,93,83.1
+STU137,Grade 11,Female,Mathematics,84,1.3,56,46.7
+STU138,Grade 9,Male,Science,52,7.1,64,50.0
+STU139,Grade 9,Female,Computer Science,99,5.1,78,82.6
+STU140,Grade 12,Male,English,86,4.1,66,50.3
+STU141,Grade 8,Male,English,93,6.1,85,84.0
+STU142,Grade 12,Male,Mathematics,93,4.4,80,70.9
+STU143,Grade 11,Male,Computer Science,100,7.1,55,62.6
+STU144,Grade 11,Female,Computer Science,79,7.3,66,86.2
+STU145,Grade 11,Female,Science,87,4.0,73,49.4
+STU146,Grade 11,Male,Computer Science,83,2.9,46,56.2
+STU147,Grade 11,Male,Computer Science,61,5.1,81,71.5
+STU148,Grade 10,Female,Mathematics,68,7.4,52,54.4
+STU149,Grade 9,Male,Computer Science,86,2.5,55,63.4
+STU150,Grade 11,Female,English,93,5.4,47,56.1
+STU151,Grade 8,Male,Mathematics,98,5.4,55,65.5
+STU152,Grade 8,Male,Mathematics,66,6.1,42,55.2
+STU153,Grade 8,Female,Science,59,1.9,80,48.1
+STU154,Grade 8,Male,Computer Science,98,6.0,41,68.0
+STU155,Grade 10,Female,Science,96,7.4,57,77.8
+STU156,Grade 8,Male,English,61,2.3,56,25.4
+STU157,Grade 11,Male,Mathematics,65,2.7,56,58.3
+STU158,Grade 12,Male,Mathematics,73,7.8,63,51.0
+STU159,Grade 8,Female,Mathematics,68,2.3,47,51.8
+STU160,Grade 10,Male,English,57,7.0,36,62.6
+STU161,Grade 10,Male,English,80,4.4,63,46.5
+STU162,Grade 8,Male,Science,70,2.7,86,52.9
+STU163,Grade 12,Male,Science,66,7.1,61,51.6
+STU164,Grade 8,Female,Science,72,4.1,84,59.6
+STU165,Grade 10,Female,Computer Science,86,4.6,57,54.5
+STU166,Grade 9,Male,Mathematics,65,3.5,78,63.6
+STU167,Grade 11,Female,Mathematics,55,5.2,56,64.7
+STU168,Grade 10,Male,Science,57,2.1,77,62.5
+STU169,Grade 8,Male,Mathematics,74,3.7,71,50.7
+STU170,Grade 11,Male,Science,67,7.8,95,75.2
+STU171,Grade 8,Female,Computer Science,74,2.8,90,43.0
+STU172,Grade 8,Female,Computer Science,61,5.6,37,39.7
+STU173,Grade 9,Female,English,64,3.3,97,71.1
+STU174,Grade 11,Female,Computer Science,75,6.4,53,75.9
+STU175,Grade 11,Female,Science,90,1.9,57,36.8
+STU176,Grade 9,Female,Computer Science,94,7.8,63,66.9
+STU177,Grade 10,Female,English,75,4.2,64,55.6
+STU178,Grade 8,Female,Mathematics,96,2.7,73,61.8
+STU179,Grade 12,Female,Science,81,1.5,59,38.1
+STU180,Grade 8,Male,Mathematics,59,2.2,42,41.4
+STU181,Grade 8,Female,English,65,4.6,92,59.8
+STU182,Grade 10,Female,English,56,3.4,50,43.3
+STU183,Grade 8,Female,English,66,6.8,35,58.0
+STU184,Grade 9,Female,Mathematics,72,4.0,39,45.7
+STU185,Grade 9,Female,Mathematics,75,2.7,37,36.8
+STU186,Grade 11,Female,Mathematics,70,5.3,99,69.6
+STU187,Grade 12,Female,Mathematics,71,5.9,38,50.8
+STU188,Grade 8,Female,English,56,2.2,98,52.3
+STU189,Grade 8,Female,English,63,2.2,44,36.3
+STU190,Grade 10,Female,Science,64,1.3,55,55.8
+STU191,Grade 9,Female,Science,56,6.2,80,69.3
+STU192,Grade 12,Male,Mathematics,58,5.6,61,52.5
+STU193,Grade 11,Male,Computer Science,100,4.3,100,82.0
+STU194,Grade 9,Female,Computer Science,97,6.9,75,71.3
+STU195,Grade 11,Female,English,57,6.6,47,65.5
+STU196,Grade 10,Male,English,99,5.1,43,61.3
+STU197,Grade 10,Female,English,72,7.1,70,66.3
+STU198,Grade 8,Male,Science,78,2.4,92,64.6
+STU199,Grade 12,Male,Science,67,1.8,88,38.1
+STU200,Grade 11,Male,English,80,2.9,46,35.0
+STU201,Grade 9,Male,English,79,1.4,48,29.5
+STU202,Grade 10,Male,English,88,4.7,68,63.7
+STU203,Grade 8,Female,Computer Science,84,7.6,87,95.4
+STU204,Grade 8,Male,Science,67,1.3,54,62.5
+STU205,Grade 11,Female,Computer Science,91,1.9,50,53.3
+STU206,Grade 10,Female,Computer Science,88,4.2,90,73.2
+STU207,Grade 12,Male,English,66,7.5,92,56.9
+STU208,Grade 10,Male,English,63,3.2,38,34.8
+STU209,Grade 11,Female,Mathematics,80,4.6,38,41.5
+STU210,Grade 11,Male,Mathematics,73,1.3,54,35.5
+STU211,Grade 10,Male,Computer Science,84,2.0,44,41.7
+STU212,Grade 11,Female,Science,93,7.9,58,66.5
+STU213,Grade 10,Female,English,94,7.8,60,52.0
+STU214,Grade 9,Male,English,83,1.0,71,56.6
+STU215,Grade 10,Female,Computer Science,52,7.7,88,60.0
+STU216,Grade 10,Male,Mathematics,86,5.5,55,62.4
+STU217,Grade 11,Male,Science,92,7.1,72,93.8
+STU218,Grade 11,Male,Mathematics,89,4.2,80,55.8
+STU219,Grade 8,Female,Mathematics,75,4.6,38,22.8
+STU220,Grade 8,Female,Mathematics,72,4.4,94,63.4
+STU221,Grade 9,Female,Mathematics,93,5.7,91,86.1
+STU222,Grade 8,Female,English,88,2.0,79,76.2
+STU223,Grade 10,Female,English,64,1.2,54,26.8
+STU224,Grade 11,Male,Mathematics,98,3.2,51,58.5
+STU225,Grade 8,Male,Science,53,5.9,38,42.5
+STU226,Grade 8,Male,Computer Science,78,2.4,48,43.6
+STU227,Grade 9,Male,Science,71,5.7,37,77.1
+STU228,Grade 9,Female,Science,74,7.8,92,63.0
+STU229,Grade 10,Male,Science,62,1.7,89,55.1
+STU230,Grade 11,Female,Mathematics,67,5.7,38,54.7
+STU231,Grade 9,Male,English,82,4.1,58,66.0
+STU232,Grade 8,Female,Science,65,7.1,68,65.9
+STU233,Grade 11,Female,Mathematics,94,2.2,64,56.7
+STU234,Grade 11,Male,Science,91,5.8,53,57.7
+STU235,Grade 8,Male,Science,93,6.9,65,72.8
+STU236,Grade 9,Male,Mathematics,51,7.6,94,68.8
+STU237,Grade 8,Male,English,84,5.8,94,80.4
+STU238,Grade 11,Female,English,91,4.5,53,53.4
+STU239,Grade 12,Male,Computer Science,83,5.3,83,72.1
+STU240,Grade 12,Male,Mathematics,79,7.1,97,78.3
+STU241,Grade 10,Female,Computer Science,62,5.0,56,63.9
+STU242,Grade 8,Male,Computer Science,62,1.2,58,39.5
+STU243,Grade 8,Male,Computer Science,67,7.5,64,47.7
+STU244,Grade 10,Male,English,81,5.8,92,85.4
+STU245,Grade 10,Male,Mathematics,81,5.7,65,53.9
+STU246,Grade 10,Male,Computer Science,84,2.5,98,57.5
+STU247,Grade 11,Female,Mathematics,88,5.6,53,54.2
+STU248,Grade 8,Male,Mathematics,95,3.8,82,79.5
+STU249,Grade 11,Male,English,78,5.6,79,45.4
+STU250,Grade 10,Male,Computer Science,98,1.7,89,93.0
+STU251,Grade 8,Male,Computer Science,78,5.6,89,80.8
+STU252,Grade 11,Male,Mathematics,93,8.0,52,71.7
+STU253,Grade 11,Female,Science,65,1.3,97,54.2
+STU254,Grade 10,Male,English,93,7.8,81,81.8
+STU255,Grade 8,Female,English,96,3.8,91,74.4
+STU256,Grade 10,Female,English,59,7.1,79,73.7
+STU257,Grade 8,Male,English,79,6.5,67,71.5
+STU258,Grade 12,Male,Computer Science,74,5.0,51,54.7
+STU259,Grade 9,Male,Computer Science,88,6.2,38,55.0
+STU260,Grade 9,Male,Science,69,7.1,54,59.5
+STU261,Grade 9,Female,English,54,3.8,81,53.2
+STU262,Grade 10,Male,English,50,3.3,49,52.5
+STU263,Grade 12,Male,Mathematics,79,5.7,81,74.0
+STU264,Grade 8,Male,Computer Science,98,6.7,43,33.6
+STU265,Grade 11,Male,English,52,6.3,50,59.1
+STU266,Grade 8,Male,Science,94,6.6,95,81.8
+STU267,Grade 11,Male,Science,63,4.0,44,45.0
+STU268,Grade 8,Female,Computer Science,79,6.7,84,68.7
+STU269,Grade 12,Female,Science,99,1.8,37,55.2
+STU270,Grade 11,Male,Science,53,4.8,85,69.3
+STU271,Grade 10,Male,Computer Science,67,1.0,53,31.1
+STU272,Grade 8,Male,English,86,3.3,76,63.7
+STU273,Grade 8,Female,English,74,3.6,69,45.5
+STU274,Grade 11,Male,Science,97,3.8,80,51.8
+STU275,Grade 10,Female,Science,50,5.9,60,47.9
+STU276,Grade 10,Male,English,95,3.7,98,79.6
+STU277,Grade 12,Male,Computer Science,64,4.1,71,64.7
+STU278,Grade 10,Male,Science,58,2.7,83,58.1
+STU279,Grade 10,Male,Mathematics,64,3.6,55,55.1
+STU280,Grade 10,Female,Computer Science,98,2.6,98,73.1
+STU281,Grade 9,Female,Science,73,1.5,39,30.7
+STU282,Grade 12,Male,Science,53,5.2,38,49.1
+STU283,Grade 8,Male,Mathematics,61,5.7,73,68.8
+STU284,Grade 11,Female,Mathematics,86,5.3,69,71.7
+STU285,Grade 8,Female,English,86,4.2,35,60.3
+STU286,Grade 12,Female,Computer Science,92,3.7,58,63.3
+STU287,Grade 11,Female,Computer Science,55,7.0,91,73.6
+STU288,Grade 12,Male,English,88,4.6,75,75.1
+STU289,Grade 10,Female,Computer Science,95,4.4,88,69.7
+STU290,Grade 11,Male,Computer Science,73,1.2,80,41.6
+STU291,Grade 10,Female,Computer Science,60,3.4,94,58.2
+STU292,Grade 8,Female,Computer Science,62,3.7,94,53.9
+STU293,Grade 8,Female,Computer Science,83,3.8,91,59.1
+STU294,Grade 11,Female,Mathematics,74,5.1,65,57.7
+STU295,Grade 11,Female,Computer Science,56,4.7,58,42.8
+STU296,Grade 12,Male,Mathematics,53,5.3,70,53.2
+STU297,Grade 12,Male,Computer Science,57,6.4,64,40.1
+STU298,Grade 10,Female,English,69,6.7,58,63.1
+STU299,Grade 11,Female,Science,78,6.0,64,62.9
+STU300,Grade 8,Male,Mathematics,100,7.7,41,58.1
+STU301,Grade 12,Female,Computer Science,94,1.1,69,58.1
+STU302,Grade 12,Female,English,95,2.4,89,72.7
+STU303,Grade 8,Male,Science,59,1.1,48,19.3
+STU304,Grade 12,Female,Mathematics,92,5.5,44,50.0
+STU305,Grade 10,Female,Science,83,7.3,50,56.1
+STU306,Grade 11,Male,English,75,2.7,88,49.6
+STU307,Grade 8,Male,Mathematics,90,7.5,78,84.3
+STU308,Grade 11,Male,Science,98,1.4,79,55.1
+STU309,Grade 12,Female,Computer Science,52,7.5,90,68.1
+STU310,Grade 12,Male,Mathematics,55,3.5,91,37.8
+STU311,Grade 8,Male,Science,54,1.7,55,45.1
+STU312,Grade 10,Male,English,54,4.4,84,45.9
+STU313,Grade 9,Male,English,96,2.8,67,57.8
+STU314,Grade 8,Male,Mathematics,72,3.0,41,45.6
+STU315,Grade 9,Male,Science,98,3.2,49,66.5
+STU316,Grade 9,Female,Mathematics,58,6.6,66,47.6
+STU317,Grade 10,Female,Mathematics,84,4.8,54,26.5
+STU318,Grade 9,Male,Science,69,3.2,49,47.4
+STU319,Grade 9,Male,Science,98,5.3,82,89.8
+STU320,Grade 10,Male,Computer Science,91,6.0,55,75.4
+STU321,Grade 9,Female,Science,84,2.9,76,59.8
+STU322,Grade 9,Female,English,99,3.9,60,54.5
+STU323,Grade 9,Female,Mathematics,67,1.9,48,48.3
+STU324,Grade 8,Female,Mathematics,66,2.3,91,46.7
+STU325,Grade 8,Female,English,73,5.8,71,68.2
+STU326,Grade 8,Female,Science,52,2.3,92,58.3
+STU327,Grade 10,Female,English,81,4.7,55,66.6
+STU328,Grade 12,Female,English,84,6.0,37,82.5
+STU329,Grade 9,Female,Computer Science,87,1.7,71,56.5
+STU330,Grade 9,Male,English,62,5.0,83,57.0
+STU331,Grade 10,Male,Mathematics,96,2.8,53,52.1
+STU332,Grade 9,Male,English,74,7.7,46,43.9
+STU333,Grade 8,Male,Mathematics,58,4.4,95,56.2
+STU334,Grade 12,Female,Mathematics,53,6.6,75,58.5
+STU335,Grade 11,Female,Mathematics,63,4.9,67,51.1
+STU336,Grade 9,Male,Science,86,1.3,84,57.0
+STU337,Grade 8,Female,Computer Science,83,5.4,67,54.9
+STU338,Grade 11,Male,Mathematics,60,7.7,58,73.5
+STU339,Grade 12,Female,Mathematics,90,5.2,95,74.0
+STU340,Grade 11,Male,Science,52,6.7,95,69.6
+STU341,Grade 8,Female,Mathematics,77,7.2,62,62.9
+STU342,Grade 11,Female,English,78,2.6,92,62.4
+STU343,Grade 10,Male,English,58,2.5,77,58.5
+STU344,Grade 11,Female,Computer Science,52,5.3,75,49.1
+STU345,Grade 9,Male,Mathematics,74,3.9,73,51.1
+STU346,Grade 9,Male,Science,83,6.9,83,70.9
+STU347,Grade 10,Male,English,61,7.3,51,45.2
+STU348,Grade 8,Male,Science,91,3.5,99,61.5
+STU349,Grade 9,Female,Science,58,2.7,39,32.8
+STU350,Grade 12,Female,English,64,6.5,36,60.1
+STU351,Grade 9,Female,Science,89,2.9,56,54.6
+STU352,Grade 9,Male,English,74,6.8,91,76.1
+STU353,Grade 8,Female,Science,54,4.0,100,71.0
+STU354,Grade 11,Male,English,60,5.7,50,51.1
+STU355,Grade 9,Female,Mathematics,83,1.7,85,60.4
+STU356,Grade 10,Female,Computer Science,73,5.4,73,61.7
+STU357,Grade 11,Female,English,64,4.2,74,59.3
+STU358,Grade 12,Male,English,87,5.1,72,59.0
+STU359,Grade 8,Female,Computer Science,57,2.2,94,30.5
+STU360,Grade 12,Female,English,54,6.2,93,66.4
+STU361,Grade 11,Male,English,97,7.0,44,78.4
+STU362,Grade 11,Female,Science,75,2.5,98,71.1
+STU363,Grade 11,Male,Computer Science,67,1.7,97,66.3
+STU364,Grade 12,Female,Mathematics,55,1.2,83,59.4
+STU365,Grade 11,Male,English,86,5.5,98,75.9
+STU366,Grade 12,Male,Computer Science,97,5.2,66,67.5
+STU367,Grade 11,Female,Science,62,4.8,41,40.5
+STU368,Grade 10,Male,Mathematics,77,2.6,55,44.4
+STU369,Grade 11,Male,Computer Science,54,3.7,54,51.5
+STU370,Grade 12,Male,Mathematics,62,5.2,60,66.7
+STU371,Grade 9,Male,Mathematics,66,4.5,49,48.0
+STU372,Grade 11,Male,Mathematics,99,7.9,48,64.7
+STU373,Grade 9,Male,English,89,2.0,61,50.6
+STU374,Grade 10,Female,English,94,5.9,74,76.1
+STU375,Grade 8,Male,Science,81,3.8,92,51.3
+STU376,Grade 10,Male,Science,78,4.0,62,32.2
+STU377,Grade 11,Female,Computer Science,100,6.0,60,61.5
+STU378,Grade 9,Female,Science,52,5.8,97,55.0
+STU379,Grade 9,Female,Mathematics,89,7.9,100,79.8
+STU380,Grade 12,Female,Mathematics,83,1.9,59,46.6
+STU381,Grade 9,Female,English,89,1.7,37,36.6
+STU382,Grade 12,Female,Mathematics,76,6.1,78,82.2
+STU383,Grade 8,Female,Computer Science,62,5.0,76,62.9
+STU384,Grade 11,Male,Mathematics,94,2.9,40,50.7
+STU385,Grade 12,Male,Mathematics,82,1.6,73,57.9
+STU386,Grade 8,Female,Computer Science,55,1.6,86,38.1
+STU387,Grade 9,Male,Science,73,7.3,57,74.1
+STU388,Grade 9,Male,Science,68,2.3,84,53.7
+STU389,Grade 8,Male,Computer Science,65,3.3,77,61.5
+STU390,Grade 9,Female,English,89,2.6,53,39.2
+STU391,Grade 8,Female,Mathematics,77,3.5,85,45.7
+STU392,Grade 12,Male,Computer Science,82,1.5,45,49.7
+STU393,Grade 12,Female,Mathematics,97,4.6,46,60.2
+STU394,Grade 8,Male,English,90,1.5,42,33.4
+STU395,Grade 12,Male,Mathematics,62,6.6,58,50.2
+STU396,Grade 12,Male,Computer Science,92,2.6,75,69.6
+STU397,Grade 12,Male,Mathematics,94,4.8,70,52.9
+STU398,Grade 10,Female,Science,74,7.2,89,91.3
+STU399,Grade 11,Female,English,91,5.6,43,48.4
+STU400,Grade 9,Female,English,85,4.7,81,72.4
+STU401,Grade 10,Male,English,76,3.3,49,44.4
+STU402,Grade 12,Female,Computer Science,87,3.3,82,68.0
+STU403,Grade 8,Male,English,56,5.7,76,55.1
+STU404,Grade 12,Female,Science,54,8.0,94,72.8
+STU405,Grade 11,Male,Computer Science,92,5.6,46,59.1
+STU406,Grade 12,Male,Science,94,4.9,36,43.2
+STU407,Grade 8,Male,Mathematics,100,6.1,41,68.1
+STU408,Grade 11,Female,Mathematics,80,4.3,37,42.9
+STU409,Grade 12,Female,Mathematics,72,1.4,37,33.6
+STU410,Grade 11,Female,Mathematics,91,4.9,61,51.3
+STU411,Grade 9,Female,Science,59,7.7,74,42.0
+STU412,Grade 9,Male,Computer Science,81,2.2,67,49.5
+STU413,Grade 12,Female,Computer Science,92,5.8,35,79.7
+STU414,Grade 11,Female,English,79,2.4,42,50.7
+STU415,Grade 8,Male,Science,88,4.8,66,61.7
+STU416,Grade 12,Male,Mathematics,80,1.7,82,52.0
+STU417,Grade 9,Male,Science,67,4.2,38,45.0
+STU418,Grade 9,Female,English,85,6.3,53,67.3
+STU419,Grade 12,Male,English,51,3.4,66,35.9
+STU420,Grade 11,Male,Science,63,5.7,43,61.9
+STU421,Grade 9,Male,Science,62,6.6,46,61.9
+STU422,Grade 11,Female,Science,78,7.5,45,68.7
+STU423,Grade 9,Male,Computer Science,61,2.6,80,56.7
+STU424,Grade 9,Female,Mathematics,88,3.8,50,53.0
+STU425,Grade 10,Female,Science,51,2.1,35,39.1
+STU426,Grade 9,Male,Science,81,7.9,97,87.8
+STU427,Grade 8,Male,Science,62,7.5,55,57.5
+STU428,Grade 12,Female,English,95,4.8,64,57.2
+STU429,Grade 12,Male,English,76,6.9,47,60.6
+STU430,Grade 11,Male,Computer Science,98,4.6,68,79.9
+STU431,Grade 9,Female,Mathematics,90,5.4,38,42.3
+STU432,Grade 8,Female,Computer Science,66,1.6,62,29.1
+STU433,Grade 11,Male,Mathematics,89,6.3,93,78.5
+STU434,Grade 10,Female,English,80,1.9,61,48.5
+STU435,Grade 11,Male,English,83,6.8,59,66.9
+STU436,Grade 11,Male,English,73,6.5,37,56.4
+STU437,Grade 9,Male,Computer Science,94,6.0,59,62.9
+STU438,Grade 10,Female,Science,84,1.3,54,59.3
+STU439,Grade 11,Male,Science,97,3.1,68,42.9
+STU440,Grade 8,Male,English,55,2.8,60,36.3
+STU441,Grade 8,Male,Science,68,3.5,39,41.9
+STU442,Grade 12,Female,Science,79,1.6,95,42.2
+STU443,Grade 10,Female,Computer Science,56,7.6,43,53.9
+STU444,Grade 10,Female,Mathematics,59,4.9,84,77.9
+STU445,Grade 12,Female,English,90,3.1,40,47.6
+STU446,Grade 11,Female,English,81,3.8,94,68.8
+STU447,Grade 10,Male,Computer Science,83,4.1,78,49.8
+STU448,Grade 8,Female,Computer Science,77,5.2,45,47.0
+STU449,Grade 8,Female,Science,64,4.6,100,63.3
+STU450,Grade 9,Female,English,79,7.4,81,70.8
+STU451,Grade 10,Male,Mathematics,86,4.5,37,63.0
+STU452,Grade 11,Female,Computer Science,78,7.9,64,75.1
+STU453,Grade 12,Female,Mathematics,71,7.0,55,50.4
+STU454,Grade 12,Male,Mathematics,53,2.5,62,46.2
+STU455,Grade 11,Female,English,69,7.5,96,82.1
+STU456,Grade 9,Male,English,81,1.8,67,61.4
+STU457,Grade 12,Male,Computer Science,85,6.7,69,84.7
+STU458,Grade 10,Male,English,99,3.7,86,57.6
+STU459,Grade 9,Male,English,53,7.1,68,53.8
+STU460,Grade 10,Male,English,76,7.1,75,57.5
+STU461,Grade 8,Female,Mathematics,66,6.6,85,67.0
+STU462,Grade 9,Male,Computer Science,61,6.5,81,71.0
+STU463,Grade 12,Male,Science,71,3.1,92,70.7
+STU464,Grade 9,Female,Mathematics,66,1.6,91,53.2
+STU465,Grade 9,Male,English,59,3.8,57,44.8
+STU466,Grade 9,Female,Mathematics,50,2.2,82,50.4
+STU467,Grade 9,Female,English,71,5.9,56,49.6
+STU468,Grade 10,Female,English,75,3.4,51,69.4
+STU469,Grade 8,Male,Mathematics,67,7.8,45,43.7
+STU470,Grade 11,Male,Computer Science,99,5.5,49,63.0
+STU471,Grade 9,Male,English,63,6.8,69,83.9
+STU472,Grade 12,Female,Computer Science,96,1.9,67,54.2
+STU473,Grade 9,Male,Science,78,7.0,50,59.6
+STU474,Grade 12,Male,English,61,7.5,68,61.7
+STU475,Grade 10,Male,Computer Science,85,4.4,100,69.8
+STU476,Grade 12,Female,Computer Science,84,5.2,74,78.8
+STU477,Grade 11,Female,Science,61,6.4,62,37.2
+STU478,Grade 8,Male,Computer Science,56,2.2,81,65.4
+STU479,Grade 12,Male,Computer Science,78,4.5,73,46.6
+STU480,Grade 12,Male,Science,60,3.8,54,44.5
+STU481,Grade 8,Male,English,82,2.0,35,35.5
+STU482,Grade 11,Female,Computer Science,55,3.6,97,66.2
+STU483,Grade 9,Female,Computer Science,96,1.5,38,26.6
+STU484,Grade 12,Female,Computer Science,64,1.2,92,57.0
+STU485,Grade 8,Female,Mathematics,81,1.9,59,67.8
+STU486,Grade 10,Male,Science,100,7.7,81,66.7
+STU487,Grade 8,Male,Mathematics,60,4.8,72,58.9
+STU488,Grade 10,Male,Science,72,7.8,49,55.8
+STU489,Grade 11,Female,English,75,4.0,97,71.0
+STU490,Grade 9,Male,English,83,3.2,55,51.4
+STU491,Grade 8,Female,Computer Science,95,4.5,91,64.9
+STU492,Grade 12,Female,Science,83,4.1,87,70.4
+STU493,Grade 11,Male,English,78,1.7,80,71.5
+STU494,Grade 8,Male,Science,53,5.5,48,47.4
+STU495,Grade 12,Male,English,66,2.5,51,50.3
+STU496,Grade 8,Female,Mathematics,84,5.3,73,52.2
+STU497,Grade 10,Male,English,62,5.6,43,40.6
+STU498,Grade 8,Female,Mathematics,90,2.1,40,48.6
+STU499,Grade 8,Male,English,88,1.4,57,61.7
+STU500,Grade 8,Female,Computer Science,64,6.5,93,74.9
