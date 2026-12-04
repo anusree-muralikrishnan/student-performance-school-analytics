@@ -135,5 +135,6 @@ The dataset is intended for demonstration and academic analysis.
 
 ## Author
 
-BCA Honours Student  
+Anusree Muralikrishnan
+BCA 
 VIT Vellore
