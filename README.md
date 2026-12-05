@@ -1,6 +1,10 @@
 
 # Student Performance & School Analytics Dashboard
 
+## Live Dashboard
+
+[Click here to view the Student Performance & School Analytics Dashboard](https://student-performance-school-analytics.streamlit.app/)
+
 ## Project Overview
 
 The Student Performance & School Analytics Dashboard is an interactive data analytics application developed using Python and Streamlit.
