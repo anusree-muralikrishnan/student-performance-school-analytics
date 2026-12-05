@@ -1,7 +1,6 @@
 
 # Student Performance & School Analytics Dashboard
 
-
 ## Live Dashboard
 
 [Click here to view the Student Performance & School Analytics Dashboard](https://student-performance-school-analytics.streamlit.app/)
@@ -15,10 +14,6 @@
 ### 2. Subject-wise Analytics
 
 ![Subject-wise Analytics](screenshots/analytics-charts.png)
-
-## Project Overview
-
-
 
 ## Project Overview
 
